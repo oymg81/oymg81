@@ -1,46 +1,54 @@
+💼 Open to Software Engineering Opportunities
+
 # Hi, I'm Oscar Mochizaki 👋
 
-Software Engineer focused on backend development, full-stack applications, APIs, databases, and business automation systems.
+Software Engineer specializing in backend systems, APIs, and scalable business applications.
 
-I build practical software solutions that solve real problems — from job tracking platforms to business automation tools and SaaS-style systems.
+I build real-world software solutions that solve practical problems — from job tracking platforms to business automation systems and SaaS-style applications.
+
+## 🏆 Awards & Achievements
+
+- 🎓 Honor Student – Florida International University
+- 🏅 Dean’s List (multiple semesters)
+---
 
 ## 🚀 Featured Projects
 
-### Job Tracker App
+### 🧠 Job Tracker App
 A full-stack job application tracking system built with Flask and MySQL.
 
-- CRUD functionality for companies, jobs, applications, and contacts
-- MySQL relational database design
-- Dashboard metrics and application status tracking
-- Backend-focused architecture
+- Designed relational database schema for job tracking workflows
+- Implemented full CRUD operations for companies, jobs, applications, and contacts
+- Built dashboard metrics and application status tracking
+- Backend-focused architecture with clean data handling
 
 **Tech Stack:** Python, Flask, MySQL, HTML, CSS, Jinja
 
 ---
 
-### CodingSoft
-A modern software agency website for business systems, automation, and custom software solutions.
+### 🌐 CodingSoft
+A modern software solutions website focused on business systems, automation, and scalable applications.
 
-- Modern responsive UI
-- EN/ES language toggle
-- Automated chatbot interface
-- Social media integration
-- Deployed with custom domain
+- Built responsive UI with modern dark theme and glassmorphism design
+- Implemented EN/ES language toggle with persistent state (localStorage)
+- Developed interactive chatbot interface for lead generation
+- Integrated social media and deployed with custom domain
 
 **Live Demo:** https://codingsoft.tech  
 **Tech Stack:** HTML, CSS, JavaScript, GitHub Pages
 
 ---
 
-### ServeFlow
+### ⚙️ ServeFlow
 A SaaS-style platform concept for service scheduling and volunteer coordination.
 
-- Event and volunteer management
-- Scheduling workflows
-- Role-based system planning
-- Designed for churches, service teams, and small organizations
+- Designed system for event scheduling and role-based assignments
+- Modeled workflows for managing volunteers and services
+- Structured for scalability across multiple organizations
 
 **Tech Stack:** React, Node.js, Express, PostgreSQL
+
+---
 
 ## 🛠️ Technical Skills
 
@@ -51,9 +59,11 @@ A SaaS-style platform concept for service scheduling and volunteer coordination.
 **Tools:** Git, GitHub, VS Code, MySQL Workbench  
 **Focus Areas:** APIs, CRUD systems, automation, dashboards, SaaS platforms
 
+---
+
 ## 📫 Contact
 
-- Portfolio: https://codingsoft.tech
-- GitHub: https://github.com/oymg81
-- LinkedIn: Add your LinkedIn URL here
-- Email: contactcodingsoft@gmail.com
+🌐 **Portfolio:** https://codingsoft.tech  
+💻 **GitHub:** https://github.com/oymg81  
+🔗 **LinkedIn:** https://www.linkedin.com/in/oscarmochizaki  
+📧 **Email:** contactcodingsoft@gmail.com
